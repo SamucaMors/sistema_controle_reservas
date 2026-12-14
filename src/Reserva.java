@@ -1,5 +1,4 @@
 public class Reserva {
-    static final int MAX_RESERVAS = 10;
     private String nomeHospede;
     private String tipoQuarto;
     private int quantidadeDias;
